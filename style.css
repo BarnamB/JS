@@ -1,4 +1,32 @@
-body{
+/* body{
     font-family: Verdana;
     font-size: 20px;;
+} */
+
+#countLabel{
+    display: block;
+    text-align: center;
+    font-size: 10em;
+}
+
+#buttonDiv{
+    text-align: center;
+}
+
+.button{
+    padding: 20px;
+    font-size: 1em;
+    color: black;
+    background-color: rgb(87, 87, 215);
+    border: solid 1px white;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: cubic-bezier(0.075, 0.82, 0.165, 1);
+}
+
+.button:hover{
+    background-color: rgb(87, 87, 255);
+    color: white;
+    border: solid 1px black;
+    transition: 0.25s;
 }
